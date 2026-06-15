@@ -1,0 +1,29 @@
+# Facility Replay
+
+Replay a shared instrument ledger in SQLite with independent effective and recording times.
+
+## Research question
+
+What could an agent have known at a particular cutoff? Each event is a complete replacement for one logical record. A query supplies an effective time and a knowledge time. A SQLite window query filters both clocks before choosing the newest effective revision and breaking ties by recording time.
+
+## Run an experiment
+
+Use Python 3.11 or 3.12. The example runs locally without API keys or a network connection after installation.
+
+```sh
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -e '.[test]'
+facility-replay examples/input.json
+python -m pytest -q
+```
+
+[Input fixture](examples/input.json) · [Example output](examples/report.json) · [Implementation](facilityreplay/model.py)
+
+## Data and interpretation
+
+Each event lists an immutable ID, kind, logical key, effective tick, recording tick and payload. Integer ticks share a clock. A slot reserves all listed resources on a half-open interval. Signed integer amounts represent cents. Null withdraws a record. Reimporting an identical ID is safe. Ambiguous revisions fail the entire batch.
+
+## Scope
+
+Use this simulator to test agent answers against historical snapshots. It is an in-memory reference for a single facility. Conflicting bookings are retained so the evaluator can diagnose them. The example uses synthetic data. Its results are a check on the implementation and carry no empirical performance claim.

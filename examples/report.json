@@ -1,0 +1,117 @@
+{
+  "snapshots": [
+    {
+      "amount": {
+        "fee": 30000,
+        "payment": -10000
+      },
+      "balance_cents": 20000,
+      "slot": {
+        "repair": {
+          "end": 28,
+          "resources": [
+            "scope-a"
+          ],
+          "start": 19
+        },
+        "s1": {
+          "end": 25,
+          "resources": [
+            "scope-a",
+            "operator"
+          ],
+          "start": 20
+        }
+      }
+    },
+    {
+      "amount": {
+        "fee": 30000,
+        "payment": -10000
+      },
+      "balance_cents": 20000,
+      "slot": {
+        "repair": {
+          "end": 28,
+          "resources": [
+            "scope-a"
+          ],
+          "start": 19
+        },
+        "s1": {
+          "end": 25,
+          "resources": [
+            "scope-a",
+            "operator"
+          ],
+          "start": 20
+        }
+      }
+    },
+    {
+      "amount": {
+        "fee": 30000,
+        "payment": -10000
+      },
+      "balance_cents": 20000,
+      "slot": {
+        "repair": {
+          "end": 28,
+          "resources": [
+            "scope-a"
+          ],
+          "start": 19
+        },
+        "s1": {
+          "end": 32,
+          "resources": [
+            "scope-b",
+            "operator"
+          ],
+          "start": 30
+        }
+      }
+    },
+    {
+      "amount": {
+        "fee": 30000,
+        "payment": -15000
+      },
+      "balance_cents": 15000,
+      "slot": {
+        "repair": {
+          "end": 28,
+          "resources": [
+            "scope-a"
+          ],
+          "start": 19
+        },
+        "s1": {
+          "end": 32,
+          "resources": [
+            "scope-b",
+            "operator"
+          ],
+          "start": 30
+        }
+      }
+    },
+    {
+      "amount": {
+        "fee": 30000,
+        "payment": -15000
+      },
+      "balance_cents": 15000,
+      "slot": {
+        "s1": {
+          "end": 25,
+          "resources": [
+            "scope-a",
+            "operator"
+          ],
+          "start": 20
+        }
+      }
+    }
+  ]
+}
