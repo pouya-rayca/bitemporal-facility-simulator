@@ -22,21 +22,21 @@ def experiment():
             )
     rng.shuffle(events)
     grid = [[t, r] for r in range(21) for t in range(r + 1)]
-    data = dict(events=events, queries=grid)
+    data = {"events": events, "queries": grid}
     valid = analyze(data)
-    leaked = analyze(dict(events=events, queries=[[t, 100] for t, r in grid]))
-    replay = audit(data | dict(events=events[::-1]), valid)
+    leaked = analyze({"events": events, "queries": [[t, 100] for t, r in grid]})
+    replay = audit(data | {"events": events[::-1]}, valid)
     deltas = [
         b["balance_cents"] - a["balance_cents"]
         for a, b in zip(valid["snapshots"], leaked["snapshots"])
     ]
-    return dict(
-        cutoffs=len(grid),
-        replay_mismatches=sum(not r["agrees"] for r in replay),
-        incorrect_balances=sum(v != 0 for v in deltas),
-        worst_absolute_error_cents=max(map(abs, deltas)),
-        first_error=next(q for q, v in zip(grid, deltas) if v),
-    )
+    return {
+        "cutoffs": len(grid),
+        "replay_mismatches": sum(not r["agrees"] for r in replay),
+        "incorrect_balances": sum(v != 0 for v in deltas),
+        "worst_absolute_error_cents": max(map(abs, deltas)),
+        "first_error": next(q for q, v in zip(grid, deltas) if v),
+    }
 
 
 if __name__ == "__main__":
