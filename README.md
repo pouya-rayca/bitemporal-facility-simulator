@@ -2,7 +2,17 @@
 
 A correction posted on Friday can change the balance attributed to Monday. A reviewer replaying Monday’s task needs to know whether the agent could have seen it. The simulator carries both timestamps through every revision.
 
-Replay a shared instrument ledger in SQLite with independent effective and recording times. The package runs as a Python command or as a local experiment service. The included study uses synthetic examples.
+[Replicate the comparison](RESEARCH.md) · [Run locally](#run-the-study) · [Methods](docs/methods.md) · [Verification](docs/verification.md) · [Service guide](docs/operations.md)
+
+## When should a correction change an agent’s grade?
+
+At the same effective tick, one late update resolves a booking conflict and another changes the balance by **5,000 cents**. A grader can assign different verdicts to a fixed answer just by changing the knowledge cutoff. [See the sensitivity analysis →](RESEARCH.md)
+
+## When is a delayed correction worth waiting for?
+
+A [four-scenario decision tree](stopping/results.json) compares immediate decisions, optimal stopping and hindsight. With a waiting cost of one utility unit per tick, the best policy earns 2.6. A grader that reveals final records early would allow 4.8.
+
+[Optimal stopping with delayed ledger updates](stopping/README.md) · [Study implementation](stopping/)
 
 ```mermaid
 flowchart LR
@@ -13,18 +23,6 @@ flowchart LR
     E["Independent ledger replay"]
     A --> B --> C --> D --> E
 ```
-
-## Additional analysis
-
-**[When can the entire team work together?](docs/advanced-engine.md)**
-
-The [Go calendar engine](engines/main.go) identifies every interval where a specified set of resources is jointly available. It runs directly against the event log. An agent can therefore be graded on whether a proposed reservation was possible at its knowledge cutoff.
-
-```sh
-go run ./engines < examples/input.json
-```
-
-[Go implementation](engines/main.go) · [Test cases](engines/main_test.go) · [Example result](engines/result.json)
 
 ## Run the study
 
@@ -46,6 +44,16 @@ The first command after installation reads [this input](examples/input.json) and
 The two replays agreed at all 231 cutoff pairs. Ignoring recording time produced 69 incorrect balances.
 
 Apply the visibility predicates before ranking revisions. Rank tombstones alongside other values and discard them only after selecting the winning revision. Reversing those operations can resurrect a cancelled reservation.
+
+## [When can the entire team work together?](docs/advanced-engine.md)
+
+The [Go calendar engine](engines/main.go) identifies every interval where a specified set of resources is jointly available. It runs directly against the event log. An agent can therefore be graded on whether a proposed reservation was possible at its knowledge cutoff.
+
+```sh
+go run ./engines < examples/input.json
+```
+
+[Go implementation](engines/main.go) · [Test cases](engines/main_test.go) · [Example result](engines/result.json)
 
 ## Read the implementation
 
