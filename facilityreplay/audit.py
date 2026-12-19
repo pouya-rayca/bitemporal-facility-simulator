@@ -29,12 +29,12 @@ def conflicts(slots):
         for start, end, name in sorted(resources[resource]):
             active = {k: v for k, v in active.items() if v > start}
             for prior, stop in active.items():
-                yield dict(
-                    resource=resource,
-                    records=[prior, name],
-                    start=start,
-                    end=min(end, stop),
-                )
+                yield {
+                    "resource": resource,
+                    "records": [prior, name],
+                    "start": start,
+                    "end": min(end, stop),
+                }
             active[name] = end
 
 
@@ -43,11 +43,11 @@ def audit(data, result):
     for query, observed in zip(data["queries"], result["snapshots"], strict=True):
         expected = reference(data["events"], *query)
         checks.append(
-            dict(
-                query=query,
-                agrees=observed == expected,
-                conflicts=list(conflicts(expected["slot"])),
-                balance_delta=observed["balance_cents"] - expected["balance_cents"],
-            )
+            {
+                "query": query,
+                "agrees": observed == expected,
+                "conflicts": list(conflicts(expected["slot"])),
+                "balance_delta": observed["balance_cents"] - expected["balance_cents"],
+            }
         )
     return checks
