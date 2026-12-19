@@ -5,12 +5,13 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "facility-replay"
 description = "Replay a shared instrument ledger in SQLite with independent effective and recording times."
-version = "0.1.0"
+version = "0.2.0"
 requires-python = ">=3.11"
 dependencies = []
 
 [project.optional-dependencies]
-test = ["pytest>=8"]
+service = ["fastapi>=0.115", "uvicorn>=0.30", "sqlalchemy>=2", "pydantic>=2"]
+test = ["pytest>=8", "httpx2>=2", "fastapi>=0.168", "starlette>=1.11", "sqlalchemy>=2", "pydantic>=2"]
 
 [project.scripts]
 facility-replay = "facilityreplay.__main__:main"
@@ -20,3 +21,6 @@ packages = ["facilityreplay"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+facilityreplay = ["schema.sql"]

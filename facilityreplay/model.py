@@ -88,6 +88,6 @@ def analyze(data):
     store = Store()
     try:
         store.ingest(data["events"])
-        return dict(snapshots=[store.snapshot(*q) for q in data["queries"]])
+        return {"snapshots": [store.snapshot(*q) for q in data["queries"]]}
     finally:
         store.db.close()

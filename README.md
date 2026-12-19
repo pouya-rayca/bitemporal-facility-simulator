@@ -1,29 +1,53 @@
-# Facility Replay
+# Reconstructing shared-facility schedules as an agent saw them
 
-Replay a shared instrument ledger in SQLite with independent effective and recording times.
+A correction posted on Friday can change the balance attributed to Monday. A reviewer replaying Monday’s task needs to know whether the agent could have seen it. The simulator carries both timestamps through every revision.
 
-## Research question
+Replay a shared instrument ledger in SQLite with independent effective and recording times. The package runs as a Python command or as a local experiment service. The included study uses synthetic examples.
 
-What could an agent have known at a particular cutoff? Each event is a complete replacement for one logical record. A query supplies an effective time and a knowledge time. A SQLite window query filters both clocks before choosing the newest effective revision and breaking ties by recording time.
+```mermaid
+flowchart LR
+    A["Raw revisions"]
+    B["Two clock filters"]
+    C["Latest visible version"]
+    D["Resource sweep"]
+    E["Independent ledger replay"]
+    A --> B --> C --> D --> E
+```
 
-## Run an experiment
+## Run the study
 
-Use Python 3.11 or 3.12. The example runs locally without API keys or a network connection after installation.
+Use Python 3.11 or 3.12 from the repository root.
 
 ```sh
 python -m venv .venv
 . .venv/bin/activate
-python -m pip install -e '.[test]'
+python -m pip install -e '.[test,service]'
 facility-replay examples/input.json
+python -m facilityreplay.experiment
 python -m pytest -q
 ```
 
-[Input fixture](examples/input.json) · [Example output](examples/report.json) · [Implementation](facilityreplay/model.py)
+The first command after installation reads [this input](examples/input.json) and writes a JSON report to standard output. The second runs the [controlled study](facilityreplay/experiment.py). Compare your output with the [reference report](examples/report.json) and [recorded experiment](examples/experiment.json). Minor floating-point differences can occur across numerical libraries.
 
-## Data and interpretation
+## What to look for
 
-Each event lists an immutable ID, kind, logical key, effective tick, recording tick and payload. Integer ticks share a clock. A slot reserves all listed resources on a half-open interval. Signed integer amounts represent cents. Null withdraws a record. Reimporting an identical ID is safe. Ambiguous revisions fail the entire batch.
+The two replays agreed at all 231 cutoff pairs. Ignoring recording time produced 69 incorrect balances.
 
-## Scope
+Apply the visibility predicates before ranking revisions. Rank tombstones alongside other values and discard them only after selecting the winning revision. Reversing those operations can resurrect a cancelled reservation.
+
+## Read the implementation
+
+| Question | Start here |
+| --- | --- |
+| Which assumptions drive the result? | [Derivation, worked example and failure modes](docs/methods.md) |
+| What does the estimator actually compute? | [Core implementation](facilityreplay/model.py) and [audit](facilityreplay/audit.py) |
+| Which checks are independent? | [Verification protocol](docs/verification.md) and [Rust computation](native/check.rs) |
+| How are runs stored and compared? | [Architecture and transaction model](docs/architecture.md) |
+| How do I replay a batch? | [Operator guide](docs/operations.md) |
+| How do I challenge the assumptions? | [Tests](tests) and [experiment design](docs/experiment.md) |
+
+## Scope and provenance
 
 Use this simulator to test agent answers against historical snapshots. It is an in-memory reference for a single facility. Conflicting bookings are retained so the evaluator can diagnose them. The example uses synthetic data. Its results are a check on the implementation and carry no empirical performance claim.
+
+This research prototype includes AI-assisted code and documentation. The model, audit, experiment and Rust calculation are specific to this project. The local run service, Go client and Java comparison utility follow a shared implementation across the portfolio so each repository can run independently.
