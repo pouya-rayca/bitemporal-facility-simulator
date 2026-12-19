@@ -93,10 +93,12 @@ A null payload withdraws a record. If the query drops nulls before ranking, a ca
 from facilityreplay.model import Store
 
 ledger = Store()
-ledger.ingest([
-    ["a", "amount", "fee", 1, 1, 30000],
-    ["b", "amount", "fee", 3, 5, None],
-])
+ledger.ingest(
+    [
+        ["a", "amount", "fee", 1, 1, 30000],
+        ["b", "amount", "fee", 3, 5, None],
+    ]
+)
 assert ledger.snapshot(3, 4)["balance_cents"] == 30000
 assert ledger.snapshot(3, 5)["balance_cents"] == 0
 assert ledger.snapshot(2, 5)["balance_cents"] == 30000
