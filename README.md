@@ -14,6 +14,18 @@ flowchart LR
     A --> B --> C --> D --> E
 ```
 
+## Additional analysis
+
+**[When can the entire team work together?](docs/advanced-engine.md)**
+
+The [Go calendar engine](../engines/main.go) identifies every interval where a specified set of resources is jointly available. It runs directly against the event log. An agent can therefore be graded on whether a proposed reservation was possible at its knowledge cutoff.
+
+```sh
+go run ./engines < examples/input.json
+```
+
+[Go implementation](engines/main.go) · [Test cases](engines/main_test.go) · [Example result](engines/result.json)
+
 ## Implementation map
 
 | Language | Module | Responsibility |

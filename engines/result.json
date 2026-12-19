@@ -1,0 +1,261 @@
+[
+  {
+    "cutoff": [
+      5,
+      5
+    ],
+    "balance_cents": 20000,
+    "calendar": [
+      {
+        "start": 0,
+        "end": 19,
+        "unavailable_resources": [],
+        "blocking_revisions": []
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "unavailable_resources": [
+          "scope-a"
+        ],
+        "blocking_revisions": [
+          "r4"
+        ]
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "unavailable_resources": [
+          "operator",
+          "scope-a"
+        ],
+        "blocking_revisions": [
+          "r1",
+          "r4"
+        ]
+      },
+      {
+        "start": 25,
+        "end": 28,
+        "unavailable_resources": [
+          "scope-a"
+        ],
+        "blocking_revisions": [
+          "r4"
+        ]
+      },
+      {
+        "start": 28,
+        "end": 48,
+        "unavailable_resources": [],
+        "blocking_revisions": []
+      }
+    ],
+    "earliest_joint_slot": {
+      "start": 0,
+      "end": 2
+    },
+    "feasible_start_count": 37
+  },
+  {
+    "cutoff": [
+      6,
+      6
+    ],
+    "balance_cents": 20000,
+    "calendar": [
+      {
+        "start": 0,
+        "end": 19,
+        "unavailable_resources": [],
+        "blocking_revisions": []
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "unavailable_resources": [
+          "scope-a"
+        ],
+        "blocking_revisions": [
+          "r4"
+        ]
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "unavailable_resources": [
+          "operator",
+          "scope-a"
+        ],
+        "blocking_revisions": [
+          "r1",
+          "r4"
+        ]
+      },
+      {
+        "start": 25,
+        "end": 28,
+        "unavailable_resources": [
+          "scope-a"
+        ],
+        "blocking_revisions": [
+          "r4"
+        ]
+      },
+      {
+        "start": 28,
+        "end": 48,
+        "unavailable_resources": [],
+        "blocking_revisions": []
+      }
+    ],
+    "earliest_joint_slot": {
+      "start": 0,
+      "end": 2
+    },
+    "feasible_start_count": 37
+  },
+  {
+    "cutoff": [
+      6,
+      7
+    ],
+    "balance_cents": 20000,
+    "calendar": [
+      {
+        "start": 0,
+        "end": 19,
+        "unavailable_resources": [],
+        "blocking_revisions": []
+      },
+      {
+        "start": 19,
+        "end": 28,
+        "unavailable_resources": [
+          "scope-a"
+        ],
+        "blocking_revisions": [
+          "r4"
+        ]
+      },
+      {
+        "start": 28,
+        "end": 30,
+        "unavailable_resources": [],
+        "blocking_revisions": []
+      },
+      {
+        "start": 30,
+        "end": 32,
+        "unavailable_resources": [
+          "operator",
+          "scope-b"
+        ],
+        "blocking_revisions": [
+          "r5"
+        ]
+      },
+      {
+        "start": 32,
+        "end": 48,
+        "unavailable_resources": [],
+        "blocking_revisions": []
+      }
+    ],
+    "earliest_joint_slot": {
+      "start": 0,
+      "end": 2
+    },
+    "feasible_start_count": 34
+  },
+  {
+    "cutoff": [
+      6,
+      9
+    ],
+    "balance_cents": 15000,
+    "calendar": [
+      {
+        "start": 0,
+        "end": 19,
+        "unavailable_resources": [],
+        "blocking_revisions": []
+      },
+      {
+        "start": 19,
+        "end": 28,
+        "unavailable_resources": [
+          "scope-a"
+        ],
+        "blocking_revisions": [
+          "r4"
+        ]
+      },
+      {
+        "start": 28,
+        "end": 30,
+        "unavailable_resources": [],
+        "blocking_revisions": []
+      },
+      {
+        "start": 30,
+        "end": 32,
+        "unavailable_resources": [
+          "operator",
+          "scope-b"
+        ],
+        "blocking_revisions": [
+          "r5"
+        ]
+      },
+      {
+        "start": 32,
+        "end": 48,
+        "unavailable_resources": [],
+        "blocking_revisions": []
+      }
+    ],
+    "earliest_joint_slot": {
+      "start": 0,
+      "end": 2
+    },
+    "feasible_start_count": 34
+  },
+  {
+    "cutoff": [
+      3,
+      9
+    ],
+    "balance_cents": 15000,
+    "calendar": [
+      {
+        "start": 0,
+        "end": 20,
+        "unavailable_resources": [],
+        "blocking_revisions": []
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "unavailable_resources": [
+          "operator",
+          "scope-a"
+        ],
+        "blocking_revisions": [
+          "r1"
+        ]
+      },
+      {
+        "start": 25,
+        "end": 48,
+        "unavailable_resources": [],
+        "blocking_revisions": []
+      }
+    ],
+    "earliest_joint_slot": {
+      "start": 0,
+      "end": 2
+    },
+    "feasible_start_count": 41
+  }
+]
