@@ -1,0 +1,10 @@
+{
+  "cutoffs": 231,
+  "first_error": [
+    0,
+    0
+  ],
+  "incorrect_balances": 69,
+  "replay_mismatches": 0,
+  "worst_absolute_error_cents": 18800
+}
