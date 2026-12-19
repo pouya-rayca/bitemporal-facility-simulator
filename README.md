@@ -1,5 +1,7 @@
 # Reconstructing shared-facility schedules as an agent saw them
 
+[![Tracked source bytes by language, including tests](docs/source-bytes.svg)](#implementation-map)
+
 A correction posted on Friday can change the balance attributed to Monday. A reviewer replaying Monday’s task needs to know whether the agent could have seen it. The simulator carries both timestamps through every revision.
 
 Replay a shared instrument ledger in SQLite with independent effective and recording times. The package runs as a Python command or as a local experiment service. The included study uses synthetic examples.
@@ -18,7 +20,7 @@ flowchart LR
 
 **[When can the entire team work together?](docs/advanced-engine.md)**
 
-The [Go calendar engine](../engines/main.go) identifies every interval where a specified set of resources is jointly available. It runs directly against the event log. An agent can therefore be graded on whether a proposed reservation was possible at its knowledge cutoff.
+The [Go calendar engine](engines/main.go) identifies every interval where a specified set of resources is jointly available. It runs directly against the event log. An agent can therefore be graded on whether a proposed reservation was possible at its knowledge cutoff.
 
 ```sh
 go run ./engines < examples/input.json
@@ -27,6 +29,8 @@ go run ./engines < examples/input.json
 [Go implementation](engines/main.go) · [Test cases](engines/main_test.go) · [Example result](engines/result.json)
 
 ## Implementation map
+
+The chart counts bytes in tracked source and test files by extension. It excludes data, documentation, lockfiles and workflow configuration. Rebuild it from the repository root with `python scripts/source_bytes.py` after staging new files. GitHub Linguist uses its own classification rules.
 
 | Language | Module | Responsibility |
 | --- | --- | --- |

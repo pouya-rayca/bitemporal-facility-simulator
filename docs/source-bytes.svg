@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 112" role="img">
+<title>Tracked source bytes including tests. Python 23,210 bytes, Go 13,989 bytes, Java 3,986 bytes, Rust 2,094 bytes, SQL 847 bytes, Shell 475 bytes.</title>
+<rect width="760" height="112" rx="7" fill="#f3f6f9"/>
+<rect x="16.000" y="15" width="378.845" height="12" fill="#3259a5"/>
+<circle cx="22" cy="47" r="5" fill="#3259a5"/>
+<text x="34" y="52" font-family="system-ui,sans-serif" font-size="15" fill="#152938">Python · 23,210 B</text>
+<rect x="394.845" y="15" width="228.336" height="12" fill="#087e91"/>
+<circle cx="266" cy="47" r="5" fill="#087e91"/>
+<text x="278" y="52" font-family="system-ui,sans-serif" font-size="15" fill="#152938">Go · 13,989 B</text>
+<rect x="623.181" y="15" width="65.062" height="12" fill="#a15616"/>
+<circle cx="510" cy="47" r="5" fill="#a15616"/>
+<text x="522" y="52" font-family="system-ui,sans-serif" font-size="15" fill="#152938">Java · 3,986 B</text>
+<rect x="688.242" y="15" width="34.179" height="12" fill="#a23b54"/>
+<circle cx="22" cy="77" r="5" fill="#a23b54"/>
+<text x="34" y="82" font-family="system-ui,sans-serif" font-size="15" fill="#152938">Rust · 2,094 B</text>
+<rect x="722.422" y="15" width="13.825" height="12" fill="#6449a0"/>
+<circle cx="266" cy="77" r="5" fill="#6449a0"/>
+<text x="278" y="82" font-family="system-ui,sans-serif" font-size="15" fill="#152938">SQL · 847 B</text>
+<rect x="736.247" y="15" width="7.753" height="12" fill="#3c7455"/>
+<circle cx="510" cy="77" r="5" fill="#3c7455"/>
+<text x="522" y="82" font-family="system-ui,sans-serif" font-size="15" fill="#152938">Shell · 475 B</text>
+</svg>
