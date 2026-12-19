@@ -27,3 +27,9 @@ Each event lists an immutable ID, kind, logical key, effective tick, recording t
 ## Scope
 
 Use this simulator to test agent answers against historical snapshots. It is an in-memory reference for a single facility. Conflicting bookings are retained so the evaluator can diagnose them. The example uses synthetic data. Its results are a check on the implementation and carry no empirical performance claim.
+
+## Validation study
+
+Audit scheduling conflicts and reconcile payments against an independent replay. Reconstruct the ledger in Python from visible revisions without issuing SQL. Sweep resource intervals in start order, expiring reservations at their end tick. The report lists each conflicting pair separately for each shared resource.
+
+See the [analysis](facilityreplay/audit.py) and [regression cases](tests/test_audit.py). The command includes these results under `audit`.

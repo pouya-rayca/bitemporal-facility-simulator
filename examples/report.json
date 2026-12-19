@@ -1,4 +1,71 @@
 {
+  "audit": [
+    {
+      "agrees": true,
+      "balance_delta": 0,
+      "conflicts": [
+        {
+          "end": 25,
+          "records": [
+            "repair",
+            "s1"
+          ],
+          "resource": "scope-a",
+          "start": 20
+        }
+      ],
+      "query": [
+        5,
+        5
+      ]
+    },
+    {
+      "agrees": true,
+      "balance_delta": 0,
+      "conflicts": [
+        {
+          "end": 25,
+          "records": [
+            "repair",
+            "s1"
+          ],
+          "resource": "scope-a",
+          "start": 20
+        }
+      ],
+      "query": [
+        6,
+        6
+      ]
+    },
+    {
+      "agrees": true,
+      "balance_delta": 0,
+      "conflicts": [],
+      "query": [
+        6,
+        7
+      ]
+    },
+    {
+      "agrees": true,
+      "balance_delta": 0,
+      "conflicts": [],
+      "query": [
+        6,
+        9
+      ]
+    },
+    {
+      "agrees": true,
+      "balance_delta": 0,
+      "conflicts": [],
+      "query": [
+        3,
+        9
+      ]
+    }
+  ],
   "snapshots": [
     {
       "amount": {
