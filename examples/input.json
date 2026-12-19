@@ -1,0 +1,102 @@
+{
+  "events": [
+    [
+      "r1",
+      "slot",
+      "s1",
+      1,
+      1,
+      {
+        "resources": [
+          "scope-a",
+          "operator"
+        ],
+        "start": 20,
+        "end": 25
+      }
+    ],
+    [
+      "r2",
+      "amount",
+      "fee",
+      1,
+      1,
+      30000
+    ],
+    [
+      "r3",
+      "amount",
+      "payment",
+      2,
+      2,
+      -10000
+    ],
+    [
+      "r4",
+      "slot",
+      "repair",
+      5,
+      5,
+      {
+        "resources": [
+          "scope-a"
+        ],
+        "start": 19,
+        "end": 28
+      }
+    ],
+    [
+      "r5",
+      "slot",
+      "s1",
+      6,
+      7,
+      {
+        "resources": [
+          "scope-b",
+          "operator"
+        ],
+        "start": 30,
+        "end": 32
+      }
+    ],
+    [
+      "r6",
+      "amount",
+      "payment",
+      2,
+      9,
+      -15000
+    ],
+    [
+      "r3",
+      "amount",
+      "payment",
+      2,
+      2,
+      -10000
+    ]
+  ],
+  "queries": [
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      3,
+      9
+    ]
+  ]
+}
