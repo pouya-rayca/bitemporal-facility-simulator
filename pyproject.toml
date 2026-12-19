@@ -17,7 +17,7 @@ test = ["pytest>=8", "httpx2>=2", "fastapi>=0.168", "starlette>=1.11", "sqlalche
 facility-replay = "facilityreplay.__main__:main"
 
 [tool.setuptools]
-packages = ["facilityreplay"]
+packages = ["facilityreplay", "stopping"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

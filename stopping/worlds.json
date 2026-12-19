@@ -1,0 +1,93 @@
+{
+  "clocks": [
+    6,
+    7,
+    9
+  ],
+  "worlds": [
+    {
+      "probability": 0.32000000000000006,
+      "observations": [
+        [
+          1,
+          20000
+        ],
+        [
+          1,
+          20000
+        ],
+        [
+          1,
+          20000
+        ]
+      ],
+      "utilities": {
+        "reserve": -14,
+        "decline": 0
+      }
+    },
+    {
+      "probability": 0.08000000000000002,
+      "observations": [
+        [
+          1,
+          20000
+        ],
+        [
+          1,
+          20000
+        ],
+        [
+          1,
+          15000
+        ]
+      ],
+      "utilities": {
+        "reserve": -14,
+        "decline": 0
+      }
+    },
+    {
+      "probability": 0.12,
+      "observations": [
+        [
+          1,
+          20000
+        ],
+        [
+          0,
+          20000
+        ],
+        [
+          0,
+          20000
+        ]
+      ],
+      "utilities": {
+        "reserve": -14,
+        "decline": 0
+      }
+    },
+    {
+      "probability": 0.48,
+      "observations": [
+        [
+          1,
+          20000
+        ],
+        [
+          0,
+          20000
+        ],
+        [
+          0,
+          15000
+        ]
+      ],
+      "utilities": {
+        "reserve": 10,
+        "decline": 0
+      }
+    }
+  ]
+}

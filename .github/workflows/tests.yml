@@ -36,3 +36,8 @@ jobs:
       - run: go vet ./...
       - run: go test ./...
       - run: go run ./engines < examples/input.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test stopping/*.test.mjs
+      - run: node stopping/study.mjs > "$RUNNER_TEMP/decision-tree.json"

@@ -1,0 +1,334 @@
+{
+  "results": [
+    {
+      "costPerTick": 0,
+      "immediate": 0,
+      "value": 4.8,
+      "delay": 2.2,
+      "hindsight": 4.8,
+      "leakageGap": 0,
+      "decisions": [
+        {
+          "time": 7,
+          "decision": "decline"
+        },
+        {
+          "time": 7,
+          "decision": "decline"
+        },
+        {
+          "time": 9,
+          "decision": "decline"
+        },
+        {
+          "time": 9,
+          "decision": "reserve"
+        }
+      ]
+    },
+    {
+      "costPerTick": 0.5,
+      "immediate": 0,
+      "value": 3.7,
+      "delay": 2.2,
+      "hindsight": 4.8,
+      "leakageGap": 1.0999999999999996,
+      "decisions": [
+        {
+          "time": 7,
+          "decision": "decline"
+        },
+        {
+          "time": 7,
+          "decision": "decline"
+        },
+        {
+          "time": 9,
+          "decision": "decline"
+        },
+        {
+          "time": 9,
+          "decision": "reserve"
+        }
+      ]
+    },
+    {
+      "costPerTick": 1,
+      "immediate": 0,
+      "value": 2.5999999999999996,
+      "delay": 2.2,
+      "hindsight": 4.8,
+      "leakageGap": 2.2,
+      "decisions": [
+        {
+          "time": 7,
+          "decision": "decline"
+        },
+        {
+          "time": 7,
+          "decision": "decline"
+        },
+        {
+          "time": 9,
+          "decision": "decline"
+        },
+        {
+          "time": 9,
+          "decision": "reserve"
+        }
+      ]
+    },
+    {
+      "costPerTick": 2,
+      "immediate": 0,
+      "value": 1.12,
+      "delay": 1,
+      "hindsight": 4.8,
+      "leakageGap": 3.6799999999999997,
+      "decisions": [
+        {
+          "time": 7,
+          "decision": "decline"
+        },
+        {
+          "time": 7,
+          "decision": "decline"
+        },
+        {
+          "time": 7,
+          "decision": "reserve"
+        },
+        {
+          "time": 7,
+          "decision": "reserve"
+        }
+      ]
+    },
+    {
+      "costPerTick": 3,
+      "immediate": 0,
+      "value": 0.1200000000000001,
+      "delay": 1,
+      "hindsight": 4.8,
+      "leakageGap": 4.68,
+      "decisions": [
+        {
+          "time": 7,
+          "decision": "decline"
+        },
+        {
+          "time": 7,
+          "decision": "decline"
+        },
+        {
+          "time": 7,
+          "decision": "reserve"
+        },
+        {
+          "time": 7,
+          "decision": "reserve"
+        }
+      ]
+    },
+    {
+      "costPerTick": 4,
+      "immediate": 0,
+      "value": 0,
+      "delay": 0,
+      "hindsight": 4.8,
+      "leakageGap": 4.8,
+      "decisions": [
+        {
+          "time": 6,
+          "decision": "decline"
+        },
+        {
+          "time": 6,
+          "decision": "decline"
+        },
+        {
+          "time": 6,
+          "decision": "decline"
+        },
+        {
+          "time": 6,
+          "decision": "decline"
+        }
+      ]
+    }
+  ],
+  "example": {
+    "costPerTick": 1,
+    "immediate": 0,
+    "value": 2.5999999999999996,
+    "delay": 2.2,
+    "hindsight": 4.8,
+    "leakageGap": 2.2,
+    "roots": [
+      {
+        "observation": [
+          1,
+          20000
+        ],
+        "time": 6,
+        "mass": 1,
+        "actionValues": [
+          {
+            "action": "decline",
+            "value": 0
+          },
+          {
+            "action": "reserve",
+            "value": -2.4800000000000004
+          }
+        ],
+        "wait": 2.5999999999999996,
+        "decision": "wait",
+        "value": 2.5999999999999996,
+        "delay": 2.2,
+        "children": [
+          {
+            "observation": [
+              1,
+              20000
+            ],
+            "time": 7,
+            "mass": 0.4000000000000001,
+            "actionValues": [
+              {
+                "action": "decline",
+                "value": 0
+              },
+              {
+                "action": "reserve",
+                "value": -13.999999999999998
+              }
+            ],
+            "wait": -2,
+            "decision": "decline",
+            "value": 0,
+            "delay": 0,
+            "children": [
+              {
+                "observation": [
+                  1,
+                  20000
+                ],
+                "time": 9,
+                "mass": 0.32000000000000006,
+                "actionValues": [
+                  {
+                    "action": "decline",
+                    "value": 0
+                  },
+                  {
+                    "action": "reserve",
+                    "value": -13.999999999999998
+                  }
+                ],
+                "wait": null,
+                "decision": "decline",
+                "value": 0,
+                "delay": 0,
+                "children": []
+              },
+              {
+                "observation": [
+                  1,
+                  15000
+                ],
+                "time": 9,
+                "mass": 0.08000000000000002,
+                "actionValues": [
+                  {
+                    "action": "decline",
+                    "value": 0
+                  },
+                  {
+                    "action": "reserve",
+                    "value": -13.999999999999998
+                  }
+                ],
+                "wait": null,
+                "decision": "decline",
+                "value": 0,
+                "delay": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "observation": [
+              0,
+              20000
+            ],
+            "time": 7,
+            "mass": 0.6,
+            "actionValues": [
+              {
+                "action": "decline",
+                "value": 0
+              },
+              {
+                "action": "reserve",
+                "value": 5.2
+              }
+            ],
+            "wait": 6,
+            "decision": "wait",
+            "value": 6,
+            "delay": 2,
+            "children": [
+              {
+                "observation": [
+                  0,
+                  20000
+                ],
+                "time": 9,
+                "mass": 0.12,
+                "actionValues": [
+                  {
+                    "action": "decline",
+                    "value": 0
+                  },
+                  {
+                    "action": "reserve",
+                    "value": -14
+                  }
+                ],
+                "wait": null,
+                "decision": "decline",
+                "value": 0,
+                "delay": 0,
+                "children": []
+              },
+              {
+                "observation": [
+                  0,
+                  15000
+                ],
+                "time": 9,
+                "mass": 0.48,
+                "actionValues": [
+                  {
+                    "action": "decline",
+                    "value": 0
+                  },
+                  {
+                    "action": "reserve",
+                    "value": 10
+                  }
+                ],
+                "wait": null,
+                "decision": "reserve",
+                "value": 10,
+                "delay": 0,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
