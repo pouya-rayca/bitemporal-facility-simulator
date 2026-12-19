@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="361" viewBox="0 0 960 361" role="img" aria-labelledby="title description">
+<title id="title">When does it pay to wait for the ledger?</title>
+<desc id="description">Optimal value declines from 4.8 to zero as waiting becomes costly. Expected delays change from 2.2 ticks to one tick to zero.</desc>
+<rect width="960" height="361" rx="16" fill="#f8f5ed"/>
+<text x="34" y="46" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start">When does it pay to wait for the ledger?</text>
+<text x="254" y="93" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="middle">0</text>
+<rect x="220" y="140.6" width="68" height="110.4" rx="2" fill="#00786d"/>
+<text x="254" y="130.6" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="middle">4.80</text>
+<text x="254" y="286" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="450" text-anchor="middle">2.2</text>
+<text x="372" y="93" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="middle">0.5</text>
+<rect x="338" y="165.9" width="68" height="85.1" rx="2" fill="#00786d"/>
+<text x="372" y="155.9" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="middle">3.70</text>
+<text x="372" y="286" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="450" text-anchor="middle">2.2</text>
+<text x="490" y="93" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="middle">1</text>
+<rect x="456" y="191.2" width="68" height="59.8" rx="2" fill="#00786d"/>
+<text x="490" y="181.2" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="middle">2.60</text>
+<text x="490" y="286" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="450" text-anchor="middle">2.2</text>
+<text x="608" y="93" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="middle">2</text>
+<rect x="574" y="225.24" width="68" height="25.76" rx="2" fill="#3259af"/>
+<text x="608" y="215.24" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="middle">1.12</text>
+<text x="608" y="286" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="450" text-anchor="middle">1</text>
+<text x="726" y="93" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="middle">3</text>
+<rect x="692" y="248.24" width="68" height="2.76" rx="2" fill="#3259af"/>
+<text x="726" y="238.24" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="middle">0.12</text>
+<text x="726" y="286" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="450" text-anchor="middle">1</text>
+<text x="844" y="93" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="middle">4</text>
+<text x="844" y="241" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="middle">0.00</text>
+<text x="844" y="286" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="450" text-anchor="middle">0</text>
+<text x="36" y="94" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="450" text-anchor="start">Cost per tick</text>
+<text x="36" y="172" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" text-anchor="start">Optimal value</text>
+<text x="36" y="286" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="450" text-anchor="start">Mean delay</text>
+<line x1="189" y1="252" x2="909" y2="252" stroke="#cedbe3" stroke-width="1"/>
+<line x1="189" y1="104" x2="909" y2="104" stroke="#cedbe3" stroke-width="1"/>
+<line x1="34" y1="307" x2="926" y2="307" stroke="#cedbe3" stroke-width="1"/>
+<text x="34" y="340" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="start">A synthetic operator reservation   ·   expected delay is measured in ticks   ·   declining immediately earns zero</text>
+</svg>
